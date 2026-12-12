@@ -2,10 +2,8 @@
 
 - 👋 Hi, my name is Victor He. I'm a Software Engineer located in NYC.
 - 👀 I enjoy solving complex problems with interesting technologies.
-- 🌱 I’m currently working on at Justworks on Golang tax calculation services.
-- 🏃‍♂️ Core contributor to open source, community powered data structure algorithm trainer AlgoWorkout!
-- 🎤 Recently gave Tech Talk on "Message Brokers" sponsored by Jeeny and Bracelet.
-- 💞️ I’m looking to connect with other software developers / those in the technology space!
+- 🌱 I’m currently working on at Justworks on payroll tax calculations.
+- 💞️ I enjoy connecting with other software developers / those in the technology space!
 - 💼 [Linked In](https://www.linkedin.com/in/victorhe33/)
 
 <h3> Currently Working With: </h3>
@@ -14,21 +12,30 @@
 
 **Ruby**
 
-**Datadog, Snowflake**
+**Ruby on Rails**
+
 
 **PostgreSQL**
 
 **Docker**
 
-**helm**
+**Kubernetes**
+
+**Kafka**
+
+**Datadog**
+
+**Snowflake**
 
 **github actions**
 
-**AWS (DynamoDB, CDK)**
+**AWS**
 
 <h3> Previously... </h3>
 
 **TypeScript**
+
+**JavaScript**
 
 **React**
 
