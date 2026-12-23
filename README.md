@@ -24,7 +24,7 @@
 
 **Datadog**
 
-**Snowflake**
+**Snowflake/Redash**
 
 **Kargo/Argo**
 
