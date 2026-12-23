@@ -14,8 +14,7 @@
 
 **Ruby on Rails**
 
-
-**PostgreSQL**
+**PostgreSQL/MySQL/MariaDB**
 
 **Docker**
 
@@ -26,6 +25,8 @@
 **Datadog**
 
 **Snowflake**
+
+**Kargo/Argo**
 
 **github actions**
 
